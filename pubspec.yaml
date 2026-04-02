@@ -1,0 +1,14 @@
+name: flutter_assignment_app
+description: A simple Flutter assignment project
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5   # 🔥 IMPORTANT (for state management)
+
+flutter:
+  uses-material-design: true
